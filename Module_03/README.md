@@ -1,1 +1,2 @@
 # Module_03
+Cette section consiste à présenter notre projet final, réalisé en équipe avec les deux autres membres, Kylie Rivas et Tina Truong. Vous y trouverez le code utilisé pour le fonctionnement de notre prototype ainsi que notre journal de bord, qui regroupe les différentes étapes de notre démarche : nos recherches, nos expérimentations, nos choix de conception, les améliorations apportées au projet et celles qui pourraient être envisagées pour la suite.
